@@ -1,0 +1,6 @@
+{
+  "name": "Digital Portfolio — Nhập môn Công nghệ số & AI",
+  "description": "Khung website Portfolio cá nhân dành cho sinh viên học phần Nhập môn Công nghệ số và ứng dụng trí tuệ nhân tạo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
